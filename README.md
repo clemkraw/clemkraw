@@ -8,7 +8,7 @@
 
 # Clément K.
 
-**Controls Software & Infra · CNRS/IN2P3 · IJCLab**
+**High-Performance & Real-Time Software Engineering · CNRS/IN2P3 · IJCLab**
 <br/>
 <sub>🪐 Scaling innovation beyond Earth’s limits</sub>
 
@@ -37,7 +37,7 @@ Hey. I'm Clément — a CS student from Paris who spends too much time
 thinking about how things work underneath.
 
 ```
-Systems & DevOps  ·  CNRS/IN2P3 | IJCLab · PERLE Particle Accelerator Infrastructure
+HPC & Real Time   ·  CNRS/IN2P3 | IJCLab · PERLE Particle Accelerator Infrastructure
 CS Student        ·  Université Paris Cité · Bachelor of Science (BSc) in Computer Science & Software Engineering
 Location          ·  Paris, Île-de-France · Open to on-site Geneva
 Profile pic       ·  Cooper. Make of that what you will.
@@ -60,7 +60,6 @@ Profile pic       ·  Cooper. Make of that what you will.
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=020010)
 ![EPICS](https://img.shields.io/badge/EPICS-003366?style=for-the-badge&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 **`// languages`**
@@ -76,7 +75,6 @@ Profile pic       ·  Cooper. Make of that what you will.
 ## `> cat /proc/experience`
 ```
 CNRS/IN2P3 · IJCLab · PERLE Particle Accelerator                        Current
-  First Docker containerization of EPICS IOCs on PERLE
   Performance benchmarking on live accelerator infrastructure
   Online service · Control systems · Bare metal Linux
 ```

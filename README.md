@@ -8,7 +8,7 @@
 
 # Clément K.
 
-**High-Performance & Real-Time Software Engineering · CNRS/IN2P3 · IJCLab**
+**High-Performance & Real-Time Software Engineering**
 <br/>
 <sub>🪐 Scaling innovation beyond Earth’s limits</sub>
 
@@ -37,7 +37,6 @@ Hey. I'm Clément — a CS student from Paris who spends too much time
 thinking about how things work underneath.
 
 ```
-HPC & Real Time   ·  CNRS/IN2P3 | IJCLab · PERLE Particle Accelerator Infrastructure
 CS Student        ·  Université Paris Cité · Bachelor of Science (BSc) in Computer Science & Software Engineering
 Location          ·  Paris, Île-de-France · Open to on-site Geneva
 Profile pic       ·  Cooper. Make of that what you will.
@@ -74,7 +73,7 @@ Profile pic       ·  Cooper. Make of that what you will.
 
 ## `> cat /proc/experience`
 ```
-CNRS/IN2P3 · IJCLab · PERLE Particle Accelerator                        Current
+CNRS/IN2P3 · IJCLab · PERLE Particle Accelerator                        April 2026 - June 2026
   Performance benchmarking on live accelerator infrastructure
   Online service · Control systems · Bare metal Linux
 ```

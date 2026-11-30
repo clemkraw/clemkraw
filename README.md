@@ -101,10 +101,6 @@ a few things I find genuinely fascinating
 
 <div align="center">
 
-Targeting a 6–8 month technical studentship at CERN.
-Background in EPICS control systems and accelerator infrastructure.
-Reach out anytime.
-
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/let's%20connect-0A66C2?style=for-the-badge&logo=rocket&logoColor=white)](https://linkedin.com/in/clement-krawiec)
